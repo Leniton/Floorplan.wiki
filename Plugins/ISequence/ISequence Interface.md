@@ -27,7 +27,7 @@ Requests the sequence to be finished
 ```csharp
 public void End()
 ```
-#### Observations
+#### Remarks
 How long it takes for the sequence to be finished and call [OnFinished](https://github.com/Leniton/Floorplan/wiki/ISequence-Interface#OnFinished) depends of the implementation; it can end immediately, or can take some more time. If you want to do something only after the sequence is finished, it is safer to wait for the [OnFinished](https://github.com/Leniton/Floorplan/wiki/ISequence-Interface#OnFinished) callback before doing them
 # Examples
 ## Example 1
