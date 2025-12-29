@@ -54,5 +54,5 @@ public void End()
 ```
 # Examples
 # See More
-[ISequence interface](https://github.com/Leniton/Floorplan/wiki/ISequence-Interface)
+[ISequence Interface](<ISequence Interface>)
 [Extension Methods](<ISequence Extension Methods>)
