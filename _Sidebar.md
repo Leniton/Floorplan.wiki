@@ -1,4 +1,4 @@
-<details,size=200%>
+<details><size=200%>
 <summary>Plugins</summary>
 
 ## [ISequence](<ISequence Interface>)
