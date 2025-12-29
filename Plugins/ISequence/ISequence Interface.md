@@ -72,4 +72,4 @@ public class MessageSequence : ISequence
 }
 ```
 # See More
-[Extension methods](https://github.com/Leniton/Floorplan/wiki)
+[Extension Methods](<ISequence Extension Methods>)
