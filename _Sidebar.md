@@ -1,3 +1,4 @@
-# Table of Contents
-## Plugins
-[ISequence Interface](<ISequence Interface>)
+<details>
+<summary>Plugins</summary>
+# [ISequence](<ISequence Interface>)
+</details>
