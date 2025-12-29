@@ -53,7 +53,6 @@ Requests the sequence to be finished
 public void End()
 ```
 # Examples
-[ISequence-Interface](ISequence-Interface)
 # See More
 [ISequence interface](https://github.com/Leniton/Floorplan/wiki/ISequence-Interface)
-[Extension methods](https://github.com/Leniton/Floorplan/wiki)
+[Extension Methods](<ISequence Extension Methods>)
