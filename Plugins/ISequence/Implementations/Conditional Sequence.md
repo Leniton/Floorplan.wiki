@@ -54,5 +54,5 @@ public void End()
 ```
 # Examples
 # See More
-[ISequence Interface](<ISequence Interface>)
-[Extension Methods](<ISequence Extension Methods>)
+- [ISequence Interface](<ISequence Interface>)
+- [Extension Methods](<ISequence Extension Methods>)

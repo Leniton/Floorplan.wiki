@@ -72,4 +72,4 @@ public class MessageSequence : ISequence
 }
 ```
 # See More
-[Extension Methods](<ISequence Extension Methods>)
+- [Extension Methods](<ISequence Extension Methods>)
