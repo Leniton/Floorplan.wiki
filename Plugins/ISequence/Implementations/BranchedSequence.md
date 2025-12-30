@@ -8,9 +8,9 @@ A sequence wrapper that runs a different sequence depending whether the given co
 | [OnFinished](#OnFinished) | Callback for when the sequence finishes |
 ## Constructors
 
-| Name                                                                                                         | Description                                                                            |
-| ------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
-| [BranchedSequence(ISequence,ISequence,Func\<Bool>)](<#BranchedSequence(ISequence,ISequence,Func%3CBool%3E)>) | Creates a sequence that runs one of two sequences, depending on the _condition_ output |
+| Name                                                                                              | Description                                                                            |
+| ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| [BranchedSequence(ISequence,ISequence,Func\<Bool>)](#branchedsequenceisequenceisequencefuncbool) | Creates a sequence that runs one of two sequences, depending on the _condition_ output |
 ## Methods
 | Name              | Description                                                                           |
 | ----------------- | ------------------------------------------------------------------------------------- |
