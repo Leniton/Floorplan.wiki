@@ -10,7 +10,7 @@ A sequence wrapper that only runs the sequence if a certain condition is true, o
 
 | Name | Description |
 | ---- | ----------- |
-|   [#ConditionalSequence(Func <Bool>,ISequence)](<#ConditionalSequence(Func %3CBool%3E,ISequence)>)   |      Creates a sequence that only runs if the condition is true       |
+|   [ConditionalSequence(Func \<Bool>,ISequence)](#conditionalsequencefuncboolisequence)   |      Creates a sequence that only runs if the condition is true       |
 ## Methods
 | Name | Description |
 | ---- | ----------- |
