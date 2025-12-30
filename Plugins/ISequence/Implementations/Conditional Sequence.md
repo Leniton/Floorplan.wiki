@@ -10,11 +10,12 @@ A sequence wrapper that only runs the sequence if a certain condition is true, o
 
 | Name | Description |
 | ---- | ----------- |
-|   [ConditionalSequence(Func \<Bool>,ISequence)](#conditionalsequencefuncboolisequence)   |      Creates a sequence that only runs if the condition is true       |
+|   [ConditionalSequence(Func\<Bool>,ISequence)](#conditionalsequencefuncboolisequence)   |      Creates a sequence that only runs if the condition is true       |
 ## Methods
-| Name | Description |
-| ---- | ----------- |
-|      |             |
+| Name              | Description                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------- |
+| [Begin()](#Begin) | Begins the sequence if the condition is true, otherwise the sequence ends immediately |
+| [End()](#End)     | Requests the sequence to be finished                                                  |
 # Content
 ## Events
 ### OnFinished
