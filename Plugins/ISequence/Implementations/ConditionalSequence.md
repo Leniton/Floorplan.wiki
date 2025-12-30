@@ -3,9 +3,9 @@ Inherits the [ISequence interface](https://github.com/Leniton/Floorplan/wiki/ISe
 A sequence wrapper that only runs the sequence if a certain condition is true, otherwise the sequence ends immediately
 # Table of Contents
 ## Events
-| Name                                                                                   | Description                             |
-| -------------------------------------------------------------------------------------- | --------------------------------------- |
-| [OnFinished](https://github.com/Leniton/Floorplan/wiki/Conditional-Sequence#OnFinished) | Callback for when the sequence finishes |
+| Name                      | Description                             |
+| ------------------------- | --------------------------------------- |
+| [OnFinished](#OnFinished) | Callback for when the sequence finishes |
 ## Constructors
 
 | Name | Description |
